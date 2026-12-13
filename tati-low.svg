@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 100" width="50" height="100" color="#EAB308">
+  <rect id="status-line" x="0" y="90" width="50" height="10" fill="currentColor"/>
+  <g id="triangle-1" transform="translate(0 45)">
+    <polygon points="0,0 50,0 25,28" fill="currentColor"/>
+  </g>
+  <g id="triangle-2" transform="translate(0 0)">
+    <polygon points="0,0 50,0 25,28" fill="currentColor"/>
+  </g>
+</svg>
